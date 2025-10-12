@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User registration form</title>
+</head>
+<body>
+    <form id="registrationform" onsubmit="registeruser(event)">
+        <label for="fullname">Fullname:</label><br>
+        <input type="text" id="fullname" name="fulname"><br>
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email"><br>
+        <label for="password">password:</label><br>
+        <input type="text" id="password" name="password"><br>
+        <input type="submit" value="register">
+    </form>
+    <div id="successmsg" style="display:none"; >
+         <p>Registration successful</p>
+    </div>
+    <script>
+        function registeruser(event){
+              event.preventDefault();
+              document.getElementById("successmsg").style.display="block";
+              document.getElementById("registrationform").reset();
+        }
+    </script>
+</body>
+</html>
